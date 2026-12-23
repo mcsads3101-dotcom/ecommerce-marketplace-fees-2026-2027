@@ -1,1 +1,61 @@
-
+{
+  "schema_version": "2026-12-23",
+  "source": "https://usemarginpulse.com/methodology/",
+  "marketplaces": {
+    "etsy_us": {
+      "listing_fee_usd": 0.20,
+      "transaction_fee_pct": 6.5,
+      "payment_processing_pct": 3.0,
+      "payment_processing_fixed_usd": 0.25,
+      "offsite_ads_pct_under_10k": 15.0,
+      "offsite_ads_pct_over_10k": 12.0,
+      "offsite_ads_cap_usd": 100.0,
+      "calculator_url": "https://usemarginpulse.com/etsy-fee-calculator/"
+    },
+    "etsy_uk": {
+      "listing_fee_usd_fx": 0.20,
+      "transaction_fee_pct": 6.5,
+      "payment_processing_pct": 4.0,
+      "payment_processing_fixed_gbp": 0.20,
+      "regulatory_fee_pct": 0.48,
+      "vat_on_fees_pct": 20.0,
+      "calculator_url": "https://usemarginpulse.com/etsy-uk-fee-calculator/"
+    },
+    "amazon_fba_us": {
+      "referral_fee_min_pct": 8.0,
+      "referral_fee_max_pct": 17.0,
+      "referral_fee_min_usd": 0.30,
+      "low_price_fba_threshold_usd": 10.00,
+      "low_price_fba_starting_usd": 2.43,
+      "fuel_surcharge_pct": 3.5,
+      "calculator_url": "https://usemarginpulse.com/amazon-fba-calculator/",
+      "low_price_calculator_url": "https://usemarginpulse.com/amazon-fba-low-price-calculator/"
+    },
+    "shopify_us": {
+      "basic_pct": 2.9,
+      "grow_pct": 2.7,
+      "advanced_pct": 2.5,
+      "fixed_fee_usd": 0.30,
+      "calculator_url": "https://usemarginpulse.com/shopify-profit-calculator/"
+    },
+    "ebay_us": {
+      "standard_final_value_pct": 13.6,
+      "per_order_fee_usd": 0.40,
+      "sneakers_over_150_pct": 8.0,
+      "store_electronics_pct": 9.35,
+      "calculator_url": "https://usemarginpulse.com/ebay-fee-calculator/"
+    },
+    "tiktok_shop_us": {
+      "us_bundled_referral_pct": 6.0,
+      "typical_creator_commission_range_pct": [10.0, 25.0],
+      "calculator_url": "https://usemarginpulse.com/tiktok-shop-fee-calculator/"
+    },
+    "walmart_us": {
+      "monthly_fee_usd": 0.0,
+      "referral_fee_range_pct": [6.0, 15.0],
+      "wfs_starting_usd": 3.45,
+      "storage_per_cu_ft_usd": 0.75,
+      "calculator_url": "https://usemarginpulse.com/walmart-marketplace-fee-calculator/"
+    }
+  }
+}
